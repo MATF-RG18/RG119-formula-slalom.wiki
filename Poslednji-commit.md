@@ -1,0 +1,3 @@
+Ubacio sam kocke kao modele formule, prepreka i cilja, i platformu po kojoj se vozi i ubacio mogucnost kretanja, kao i njegova ogranicenja. Prepreke se nasumicno generisu u okviru platforme. Ubacio sam osvetljenje koristeci deo koda sa casova, ali nisam uspeo da zavrsim.
+
+![Screenshot from 2019-08-25 21-51-32.png](https://user-images.githubusercontent.com/44637378/63655016-c4074f00-c782-11e9-861f-aba940bb4f9c.png)
